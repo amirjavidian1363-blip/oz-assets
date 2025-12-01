@@ -1,0 +1,12 @@
+{
+  "name": "OZAK.Ai.University Edu Token",
+  "website": "https://github.com/amirjavidian1363-blip/oz-assets",
+  "description": "OZAK.Ai.University Edu Token (OZ) – USD-pegged stablecoin for educational use, fixed supply 10M, price 0.015$",
+  "explorer": "https://bscscan.com/token/0xcaee4a26711765b40ce03783dea3d8848a0722d4",
+  "research": "https://github.com/amirjavidian1363-blip/oz-assets",
+  "symbol": "OZ",
+  "type": "BEP20",
+  "decimals": 6,
+  "status": "active",
+  "tags": ["stablecoin"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "OZAK.Ai.University Edu Tokens",
+  "logoURI": "https://raw.githubusercontent.com/amirjavidian1363-blip/oz-assets/main/logo.png",
+  "keywords": ["stablecoin", "oz", "edu", "university"],
+  "tags": {
+    "stablecoin": {
+      "name": "Stablecoin",
+      "description": "Tokens pegged to USD"
+    }
+  },
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0xcaee4a26711765b40ce03783dea3d8848a0722d4",
+      "symbol": "OZ",
+      "name": "OZAK.Ai.University Edu Token",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/amirjavidian1363-blip/oz-assets/main/logo.png"
+    }
+  ],
+  "timestamp": "2025-12-01T15:00:00+00:00",
+  "version": { "major": 1, "minor": 0, "patch": 0 }
+}
